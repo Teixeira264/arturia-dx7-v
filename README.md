@@ -66,3 +66,4 @@ The engine uses six operators arranged through selectable algorithms, all editab
 Arturia Dx7 V is developed by Arturia. Yamaha and DX7 are trademarks of Yamaha Corporation. This page is an independent guide and is not affiliated with or endorsed by Arturia or Yamaha.
 
 <!-- m:06d085d143 -->
+
